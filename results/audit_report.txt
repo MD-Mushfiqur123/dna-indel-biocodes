@@ -1,0 +1,5 @@
+Consistency audit report
+
+FLAG: empty feasible universe recorded for n=9 t=1 label=strict_empty
+
+SUMMARY fatal=0 flags=1 manifest=42 best=7 simulation_rows=80 figures=5 regenerated_figures=5

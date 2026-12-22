@@ -1,0 +1,15 @@
+backups/
+checkpoints/
+bin/
+/tmp/
+temp/
+*.tmp
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+__pycache__/
+*.tar.gz
+*.zip
+*.u64

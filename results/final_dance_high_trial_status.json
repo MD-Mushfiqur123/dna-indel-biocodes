@@ -1,0 +1,30 @@
+{
+  "baseline_backup": "results/pre_10h_baseline/simulations",
+  "completed_utc": "2026-12-21T11:51:08.641783+00:00",
+  "elapsed_sec": 272.5391067720011,
+  "full_edit_trials": 250,
+  "full_indel_trials": 5000,
+  "full_log": "results/release_evidence/simulations/high_trial_full.log",
+  "full_rows": 40,
+  "full_trial_decoder_counts": {
+    "(250, 'edit')": 10,
+    "(5000, 'indel')": 30
+  },
+  "n8_promoted_hash_match": "ee398e7a56adf1cf810df7e657e90a2a96931d0e9acafe060e46d46f4d128b93",
+  "nearest_neighbor": "PASS",
+  "payload_rows": 9,
+  "payload_trials": 500,
+  "pilot_log": "results/release_evidence/simulations/high_trial_pilot.log",
+  "pilot_rows": 80,
+  "pilot_t2_trials": 10000,
+  "pilot_trial_decoder_counts": {
+    "(10000, 'indel')": 8,
+    "(20000, 'edit')": 24,
+    "(20000, 'indel')": 48
+  },
+  "pilot_trials": 20000,
+  "readme_updated": "PASS",
+  "seed": 20261220,
+  "standard_codebook_hash_checks": "PASS",
+  "status": "PASS"
+}

@@ -1,0 +1,13 @@
+FINAL_RECONCILIATION PASS
+HASH_SYNTAX csv=614 state=160 checksums=775 errors=0
+ARTIFACT_LINK_ERRORS=0
+RELEASE_EVIDENCE included=179 entries=180 A10_ROWS=10 A10_VERIFIED=10 ERRORS=0
+DEEP_VERIFICATION_RECORDS=23 A9_N12_DP=exact_radius_one_edit_ball+sampled_DP DP_PAIRS=50000 MIN_EDIT_DISTANCE=3
+DUAL_EVIDENCE legacy=7 expanded=10 attempts=4 timeout_unsealed=1
+S703_STATUS=PASS REQUESTED_EXISTS=false ACTUAL=data/deep/deep_n11_t3_hybrid_s703_180s.txt SHA256=b05bf3cb0e93a7b3926e66f7c08ea6c6f13f2adbc13983bbc031d5824ee2dc7e
+PHASE0_COUNTS jobs=2 recorded=2 status=COMPLETE
+PHASE1_COUNTS jobs=1 recorded=1 status=COMPLETE
+PHASE2_COUNTS jobs=10 recorded=10 status=COMPLETE
+PHASE3_COUNTS jobs=8 recorded=8 status=COMPLETE
+SOAK_COUNTS jobs=13 recorded=1 status=TRIMMED_WITH_DEFERRALS deferred=12
+RECOUNT {"completed_jobs": 39, "deep_manifest_rows": 23, "deep_summary_rows": 23, "deep_txt_files": 23, "job_records": 33, "phase_or_control_markers": 6, "standard_manifest_rows": 42, "state_deep_artifacts": 23}

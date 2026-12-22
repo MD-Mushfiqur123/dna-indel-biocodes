@@ -1,0 +1,118 @@
+{
+  "algebraic_baselines_not_equal_budget_search_rows": [
+    {
+      "method": "tenengolts_vt_algebraic",
+      "n": "10",
+      "path": "data/baselines/tenengolts_n10_t1_strict.txt",
+      "sha256": "e94a77656a6c52336602eff009552304ea3d881ab908e06c9fa37853244d514d"
+    },
+    {
+      "method": "tenengolts_vt_algebraic",
+      "n": "12",
+      "path": "data/baselines/tenengolts_n12_t1_strict.txt",
+      "sha256": "72350548e1b6b221ecad5815cfdb978f0c18324e3262a232c522ac2ea5923b15"
+    }
+  ],
+  "canonical_rows": 10,
+  "generated_utc": "2026-12-21T15:32:27.346672+00:00",
+  "original_mixed_draft": {
+    "mode": "0444",
+    "path": "backups/a10_equal_budget_draft_with_baselines.csv",
+    "release_included": false,
+    "sha256": "d072263dda3df5e7c9a8ffb56f21f4cb404010a7f4db6c4f912b4f29f57b9b98"
+  },
+  "pre_curation_canonical_csv": {
+    "mode": "0444",
+    "path": "backups/a10_equal_budget_pre_release_curation.csv",
+    "release_included": false,
+    "sha256": "a01f7e056ec7b0760ec5cf026e60968b91f7155592546366f70e5defdefdceb4"
+  },
+  "raw_evidence_index": "results/release_evidence/raw_evidence_index.json",
+  "release_checksums": "data/a10_equal_budget/checksums.sha256",
+  "release_manifest": "data/a10_equal_budget/a10_equal_budget_codebooks.csv",
+  "rows": [
+    {
+      "byte_identical": "true",
+      "original_candidate_path": "results/final_dance_candidates/deep_A10_random_n10_s705_60s.txt",
+      "release_artifact_path": "data/a10_equal_budget/deep_A10_random_n10_s705_60s.txt",
+      "run_id": "deep_A10_random_n10_s705_60s",
+      "sha256": "524c90ea66437411fc3017132cdad425bc0f8ea62fedb6c0317ad769b20c1565"
+    },
+    {
+      "byte_identical": "true",
+      "original_candidate_path": "results/final_dance_candidates/deep_A10_runaware_n10_s706_60s.txt",
+      "release_artifact_path": "data/a10_equal_budget/deep_A10_runaware_n10_s706_60s.txt",
+      "run_id": "deep_A10_runaware_n10_s706_60s",
+      "sha256": "8df6d6c437a29cc2713c3dd927db09258c33a1336e46614e561670c65c24f0ee"
+    },
+    {
+      "byte_identical": "true",
+      "original_candidate_path": "results/final_dance_candidates/equal_A10_tenengolts_n10_s608_60s.txt",
+      "release_artifact_path": "data/a10_equal_budget/equal_A10_tenengolts_n10_s608_60s.txt",
+      "run_id": "equal_A10_tenengolts_n10_s608_60s",
+      "sha256": "6e8cdf19bdb930a5a7249b00a84a7e7c895343245d5a75a2e3e226d1cbdb6b38"
+    },
+    {
+      "byte_identical": "true",
+      "original_candidate_path": "results/final_dance_candidates/equal_A10_hybrid_n10_s608_60s.txt",
+      "release_artifact_path": "data/a10_equal_budget/equal_A10_hybrid_n10_s608_60s.txt",
+      "run_id": "equal_A10_hybrid_n10_s608_60s",
+      "sha256": "d8ce79bd9feaadd8498405f73bea44a2d7ce19677a4a643abbe63350c7486ba5"
+    },
+    {
+      "byte_identical": "true",
+      "original_candidate_path": "results/final_dance_candidates/equal_A10_greedy_n10_s608_60s.txt",
+      "release_artifact_path": "data/a10_equal_budget/equal_A10_greedy_n10_s608_60s.txt",
+      "run_id": "equal_A10_greedy_n10_s608_60s",
+      "sha256": "be6ca606cacadeefbc89d9b42cdb047032dfd280042aa3393bdaf8fb8b3616e9"
+    },
+    {
+      "byte_identical": "true",
+      "original_candidate_path": "results/final_dance_candidates/equal_A10_random_n12_s707_60s.txt",
+      "release_artifact_path": "data/a10_equal_budget/equal_A10_random_n12_s707_60s.txt",
+      "run_id": "equal_A10_random_n12_s707_60s",
+      "sha256": "86c48e10c82b998418c6f857b721c6a378fbefe403c1479d193abd10125ec284"
+    },
+    {
+      "byte_identical": "true",
+      "original_candidate_path": "results/final_dance_candidates/equal_A10_runaware_n12_s813_60s.txt",
+      "release_artifact_path": "data/a10_equal_budget/equal_A10_runaware_n12_s813_60s.txt",
+      "run_id": "equal_A10_runaware_n12_s813_60s",
+      "sha256": "ae08fb22ad9133afdab0728e2c16e19553d8eaccee627b6c5ce89679197e1062"
+    },
+    {
+      "byte_identical": "true",
+      "original_candidate_path": "results/final_dance_candidates/equal_A10_tenengolts_n12_s610_60s.txt",
+      "release_artifact_path": "data/a10_equal_budget/equal_A10_tenengolts_n12_s610_60s.txt",
+      "run_id": "equal_A10_tenengolts_n12_s610_60s",
+      "sha256": "773961542ef2a06d5ccd7788ee110a8b59d1e9ebcf1ffbe78a47daca4af9180b"
+    },
+    {
+      "byte_identical": "true",
+      "original_candidate_path": "results/final_dance_candidates/equal_A10_hybrid_n12_s610_60s.txt",
+      "release_artifact_path": "data/a10_equal_budget/equal_A10_hybrid_n12_s610_60s.txt",
+      "run_id": "equal_A10_hybrid_n12_s610_60s",
+      "sha256": "b0fd4a398c46f7983157fdd5eba2702893ccad1a27a5b3c8b3849c4298e1e811"
+    },
+    {
+      "byte_identical": "true",
+      "original_candidate_path": "results/final_dance_candidates/equal_A10_greedy_n12_s610_60s.txt",
+      "release_artifact_path": "data/a10_equal_budget/equal_A10_greedy_n12_s610_60s.txt",
+      "run_id": "equal_A10_greedy_n12_s610_60s",
+      "sha256": "fe23763309971f8bb5cda87ee05e2820de1d0ac9b9ec7830ee9c16a9e556d411"
+    }
+  ],
+  "status": "PASS",
+  "unsupported_rows_excluded_from_canonical_csv": [
+    {
+      "method": "dual_hybrid",
+      "n": "10",
+      "reason": "exact CLI supports greedy, random, runaware, tenengolts, ils, hybrid; no dual_hybrid"
+    },
+    {
+      "method": "dual_hybrid",
+      "n": "12",
+      "reason": "exact CLI supports greedy, random, runaware, tenengolts, ils, hybrid; no dual_hybrid"
+    }
+  ]
+}

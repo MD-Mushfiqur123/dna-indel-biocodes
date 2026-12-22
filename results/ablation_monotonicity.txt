@@ -1,0 +1,58 @@
+n=8 A0=2005 A1=1018 A2=1015 A3=1015 A4=1006 A5=1006 A6=868 A7=908 A8=696
+n=8 A0>=A1: 2005 >= 1018 -> PASS
+n=8 A1>=A2: 1018 >= 1015 -> PASS
+n=8 A2>=A3: 1015 >= 1015 -> PASS
+n=8 A3>=A4: 1015 >= 1006 -> PASS
+n=8 A4>=A6: 1006 >= 868 -> PASS
+n=8 A4>=A7: 1006 >= 908 -> PASS
+n=8 A4>=A8: 1006 >= 696 -> PASS
+n=8 A5>=A4: 1006 >= 1006 -> PASS
+n=10 A0=23829 A1=10743 A2=10375 A3=10363 A4=10095 A5=16841 A6=8006 A7=8404 A8=6705
+n=10 A0>=A1: 23829 >= 10743 -> PASS
+n=10 A1>=A2: 10743 >= 10375 -> PASS
+n=10 A2>=A3: 10375 >= 10363 -> PASS
+n=10 A3>=A4: 10363 >= 10095 -> PASS
+n=10 A4>=A6: 10095 >= 8006 -> PASS
+n=10 A4>=A7: 10095 >= 8404 -> PASS
+n=10 A4>=A8: 10095 >= 6705 -> PASS
+n=10 A5>=A4: 16841 >= 10095 -> PASS
+n=12 A0=297166 A1=121866 A2=115269 A3=114821 A4=106140 A5=182099 A6=76620 A7=79319 A8=68629
+n=12 A0>=A1: 297166 >= 121866 -> PASS
+n=12 A1>=A2: 121866 >= 115269 -> PASS
+n=12 A2>=A3: 115269 >= 114821 -> PASS
+n=12 A3>=A4: 114821 >= 106140 -> PASS
+n=12 A4>=A6: 106140 >= 76620 -> PASS
+n=12 A4>=A7: 106140 >= 79319 -> PASS
+n=12 A4>=A8: 106140 >= 68629 -> PASS
+n=12 A5>=A4: 182099 >= 106140 -> PASS
+STANDARD_SUMMARY failures=0
+DEEP_BOUNDED_SEARCHES=23
+deep n=8 t=1>=t=3: 1017 >= 16 -> PASS
+deep n=9 t=1>=t=3: 3846 >= 35 -> PASS
+deep n=10 t=1>=t=2: 10176 >= 575 -> PASS
+deep n=10 t=1>=t=3: 10176 >= 67 -> PASS
+deep n=10 t=2>=t=3: 575 >= 67 -> PASS
+deep n=11 t=1>=t=2: 40508 >= 1870 -> PASS
+deep n=11 t=1>=t=3: 40508 >= 170 -> PASS
+deep n=11 t=2>=t=3: 1870 >= 170 -> PASS
+deep n=12 t=1>=t=2: 106160 >= 4496 -> PASS
+deep n=12 t=1>=t=3: 106160 >= 365 -> PASS
+deep n=12 t=2>=t=3: 4496 >= 365 -> PASS
+CROSS_SCOPE deep n=8 t=1 strict >= standard incumbent: 1017 >= 1006 -> PASS
+CROSS_SCOPE deep n=9 t=1 bal45 >= standard incumbent: 3846 >= 3842 -> PASS
+CROSS_SCOPE deep n=10 t=1 strict >= standard incumbent: 10176 >= 10095 -> PASS
+CROSS_SCOPE deep n=10 t=2 strict >= standard incumbent: 575 >= 572 -> PASS
+CROSS_SCOPE deep n=11 t=1 strict >= standard incumbent: 40508 >= 40479 -> PASS
+CROSS_SCOPE deep n=12 t=1 strict >= standard incumbent: 106160 >= 106140 -> PASS
+CROSS_SCOPE deep n=12 t=2 strict >= standard incumbent: 4496 >= 4495 -> PASS
+deep n=8 primary>=A11_no_pal6: 1017 >= 1000 -> PASS
+deep n=10 primary>=A11_no_pal6: 10176 >= 10059 -> PASS
+deep n=12 primary>=A11_no_pal6: 106160 >= 103013 -> PASS
+deep A2 shared no-hairpin n=8 >= deep primary stem=3: 1021 >= 1017 -> PASS
+deep A3 comparison=NOT_COMPARED shared_hairpin_stem=0 != A3_hairpin_stem=4
+CROSS_SCOPE deep A10_random n=12 >= standard A10_random n=12: 84282 >= 84128 -> PASS
+CROSS_SCOPE deep A10_runaware n=12 >= standard A10_runaware n=12: 96421 >= 96256 -> PASS
+A10_SUPPORTED_ROWS=10
+DEEP_SUMMARY failures=0
+SUMMARY failures=0
+SCOPE_COUNTS standard_manifest=42 deep_manifest=23 standard_and_deep_paths_disjoint=PASS

@@ -1,0 +1,235 @@
+{
+  "artifact_link_errors": [],
+  "campaign": {
+    "phase0": {
+      "ids": [
+        "phase0_baseline_lock",
+        "phase0_make_test"
+      ],
+      "jobs": 2,
+      "recorded": 2,
+      "status": "COMPLETE"
+    },
+    "phase1": {
+      "ids": [
+        "phase1_exact_mwu_dual_bounds"
+      ],
+      "jobs": 1,
+      "recorded": 1,
+      "status": "COMPLETE"
+    },
+    "phase2": {
+      "jobs": 10,
+      "missing": [],
+      "recorded": 10,
+      "status": "COMPLETE"
+    },
+    "phase3": {
+      "jobs": 8,
+      "missing": [],
+      "recorded": 8,
+      "status": "COMPLETE"
+    },
+    "recount": {
+      "completed_jobs": 39,
+      "deep_manifest_rows": 23,
+      "deep_summary_rows": 23,
+      "deep_txt_files": 23,
+      "job_records": 33,
+      "phase_or_control_markers": 6,
+      "standard_manifest_rows": 42,
+      "state_deep_artifacts": 23
+    },
+    "soak": {
+      "deferred": 12,
+      "deferred_ids": [
+        "soak_n9_t1_bal45_hybrid_s802_1800s",
+        "soak_n10_t1_strict_hybrid_s803_1800s",
+        "soak_n11_t1_strict_hybrid_s804_1800s",
+        "soak_n12_t1_strict_hybrid_s805_3600s",
+        "soak_n10_t2_strict_hybrid_s806_1800s",
+        "soak_n12_t2_strict_hybrid_s807_3600s",
+        "soak_n8_t3_hybrid_s808_1800s",
+        "soak_n10_t3_hybrid_s809_1800s",
+        "soak_n11_t3_hybrid_s810_1800s",
+        "soak_n12_t3_hybrid_s811_3600s",
+        "soak_A10_random_n12_s812_1800s",
+        "soak_A10_runaware_n12_s813_1800s"
+      ],
+      "jobs": 13,
+      "raw_watchdog_log": "/home/user/soak_queue_watchdog.log",
+      "reason": "s801_exited_cleanly_candidate_saved_remaining_soak_queue_trimmed_for_paper_completion",
+      "recorded": 1,
+      "recorded_ids": [
+        "soak_n8_t1_strict_hybrid_s801_1800s"
+      ],
+      "status": "TRIMMED_WITH_DEFERRALS"
+    }
+  },
+  "combined_peak_VmHWM_MiB": "NOT_ESTABLISHED",
+  "dual_evidence": {
+    "attempt_rows": 4,
+    "errors": [],
+    "expanded_rows": 10,
+    "legacy_rows": 7,
+    "timeout_unsealed": 1
+  },
+  "errors": [],
+  "exact_final_campaign_wall_sec": "NOT_ESTABLISHED",
+  "final_scope_checks": {
+    "cross_hybridization_scopes": {
+      "all_manifest": 42,
+      "primary": 7,
+      "primary_and_ablations": 37
+    },
+    "errors": [],
+    "linked_codebooks": {
+      "proposed_n10_t1": {
+        "paths": [
+          "data/codebook_n10_t1_strict.txt"
+        ],
+        "payload_rows": 0,
+        "sha256": "b6819f7355ff15f503ab161f7ef050e9a81747dae9b3d816bd3bd7d9a988cc73",
+        "simulation_rows": 15
+      },
+      "proposed_n10_t2": {
+        "paths": [
+          "data/codebook_n10_t2_strict.txt"
+        ],
+        "payload_rows": 0,
+        "sha256": "f508f53ebc4f812261c2b62b8051ea05f5c03b0c83e6f959e22d11894111b2b5",
+        "simulation_rows": 8
+      },
+      "proposed_n10_t2_edit_decoder": {
+        "paths": [
+          "data/codebook_n10_t2_strict.txt"
+        ],
+        "payload_rows": 0,
+        "sha256": "f508f53ebc4f812261c2b62b8051ea05f5c03b0c83e6f959e22d11894111b2b5",
+        "simulation_rows": 3
+      },
+      "proposed_n10_t2_indel_decoder": {
+        "paths": [
+          "data/codebook_n10_t2_strict.txt"
+        ],
+        "payload_rows": 0,
+        "sha256": "f508f53ebc4f812261c2b62b8051ea05f5c03b0c83e6f959e22d11894111b2b5",
+        "simulation_rows": 9
+      },
+      "proposed_n12_t1_edit_decoder": {
+        "paths": [
+          "data/codebook_n12_t1_strict.txt"
+        ],
+        "payload_rows": 0,
+        "sha256": "5f8b5256cd043f35309ff2a1806d78d7303c507b2766a2d9c6ce65893ff0b7fe",
+        "simulation_rows": 4
+      },
+      "proposed_n12_t1_indel_decoder": {
+        "paths": [
+          "data/codebook_n12_t1_strict.txt"
+        ],
+        "payload_rows": 0,
+        "sha256": "5f8b5256cd043f35309ff2a1806d78d7303c507b2766a2d9c6ce65893ff0b7fe",
+        "simulation_rows": 12
+      },
+      "proposed_n12_t2_edit_decoder": {
+        "paths": [
+          "data/codebook_n12_t2_strict.txt"
+        ],
+        "payload_rows": 0,
+        "sha256": "ba6fe95622d2d8147ade5255753c4349fa2836e76aaa96eccb698a57a998dd24",
+        "simulation_rows": 3
+      },
+      "proposed_n12_t2_indel_decoder": {
+        "paths": [
+          "data/codebook_n12_t2_strict.txt"
+        ],
+        "payload_rows": 0,
+        "sha256": "ba6fe95622d2d8147ade5255753c4349fa2836e76aaa96eccb698a57a998dd24",
+        "simulation_rows": 9
+      },
+      "proposed_n8_t1": {
+        "paths": [
+          "data/ablations/A5_relaxed_gc_n8.txt",
+          "data/codebook_n8_t1_strict.txt"
+        ],
+        "payload_rows": 9,
+        "sha256": "ee398e7a56adf1cf810df7e657e90a2a96931d0e9acafe060e46d46f4d128b93",
+        "simulation_rows": 21
+      },
+      "random_bio_n8_matched": {
+        "paths": [
+          "data/controls/random_bio_n8_matched.txt"
+        ],
+        "payload_rows": 0,
+        "sha256": "183749e623b1cd89720ebf6bcd73ad943571128ec019ab6c94e7436d269f8da0",
+        "simulation_rows": 12
+      },
+      "random_unconstrained_n8_matched": {
+        "paths": [
+          "data/controls/random_unconstrained_n8_matched.txt"
+        ],
+        "payload_rows": 0,
+        "sha256": "789c58f01ff856f261b4b8c8a78994979c1d627651a941004912f8556689a150",
+        "simulation_rows": 12
+      },
+      "tenengolts_n8_t1": {
+        "paths": [
+          "data/baselines/tenengolts_n8_t1_strict.txt"
+        ],
+        "payload_rows": 0,
+        "sha256": "9d59a58285ad277a72f72ff4dc7cd671f02b11bdd2bb505760379e249e2a6f7e",
+        "simulation_rows": 12
+      }
+    },
+    "payload_rows_checked": 9,
+    "radius": {
+      "artifacts": 5,
+      "failures": 0,
+      "samples": 1000,
+      "status": "PASS"
+    },
+    "simulation_rows_checked": 120,
+    "status": "PASS"
+  },
+  "generated_utc": "2026-12-21T15:47:10.542284+00:00",
+  "hash_syntax": {
+    "checksum_and_dual_meta_fields": 775,
+    "csv_hash_fields": 614,
+    "errors": [],
+    "state_hash_fields": 160
+  },
+  "notes": [
+    "Raw watchdog logs are preserved verbatim; corrected provenance is recorded separately.",
+    "The raw s801 watchdog line contains size=9153, while the independently verified candidate and registered artifact contain 1017 codewords; the hash is the registered s801 hash.",
+    "The earlier A9 dp_pairs=0 log is raw history; canonical state and deep verification use the later independent sampled-DP PASS record.",
+    "No upload, push, submission, DOI minting, or thermodynamic Delta G is performed."
+  ],
+  "release_evidence": {
+    "a10_release_rows": 10,
+    "a10_verification_records": 10,
+    "errors": [],
+    "release_evidence_entries": 180,
+    "release_evidence_included": 179,
+    "state_completed_markers": 6
+  },
+  "s703": {
+    "actual_codebook_size": 170,
+    "actual_path": "data/deep/deep_n11_t3_hybrid_s703_180s.txt",
+    "actual_sha256": "b05bf3cb0e93a7b3926e66f7c08ea6c6f13f2adbc13983bbc031d5824ee2dc7e",
+    "reason": "The configured phase3 run is deep_n11_t3_hybrid_s703_180s (180-second cap); no 1800-second s703 artifact was run or registered.",
+    "requested_path": "data/deep/deep_n11_t3_hybrid_s703_1800s.txt",
+    "requested_path_exists": false,
+    "run_id": "deep_n11_t3_hybrid_s703_180s",
+    "status": "PASS",
+    "summary_link_consistent": true
+  },
+  "status": "PASS",
+  "targeted_canonical": {
+    "deep_a11_no_pal6_rows": 3,
+    "deep_verification_records": 23,
+    "errors": [],
+    "standard_no_pal6_rows": 42,
+    "standard_verification_records": 42
+  }
+}

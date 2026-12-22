@@ -1,0 +1,14 @@
+{
+  "archive": "dna-indel-biocodes-final-dance-verified.tar.gz",
+  "archive_sha256": "780a727b1477bf8adef060b75d7c3ca81f0e096dc24961217a9807763326908b",
+  "archive_size_bytes": 49626254,
+  "archive_verification": "PASS",
+  "archive_verification_log": "results/final_dance_archive_verification.log",
+  "completed_utc": "2026-12-21T15:49:28.390617+00:00",
+  "external_actions": "NONE",
+  "manifest": "results/final_dance_release_files.sha256",
+  "manifest_entries": 484,
+  "status": "PASS",
+  "tarball_hash_file": "results/final_dance_release_tarball.sha256",
+  "verification_scope": "read-only; no extraction; archive and workspace hashes matched 484/484; includes rewritten paper/main.tex"
+}

@@ -1,0 +1,11 @@
+path,n,t,metric,gc_mode,gc_min_pct,gc_max_pct,max_run,hairpin_stem,hairpin_loop,no_pal4,no_pal6,boundary_run,forbid_motifs,run_id,method
+data/a10_equal_budget/deep_A10_random_n10_s705_60s.txt,10,1,indel,strict,45,55,3,3,2,0,0,0,,deep_A10_random_n10_s705_60s,random
+data/a10_equal_budget/deep_A10_runaware_n10_s706_60s.txt,10,1,indel,strict,45,55,3,3,2,0,0,0,,deep_A10_runaware_n10_s706_60s,runaware
+data/a10_equal_budget/equal_A10_tenengolts_n10_s608_60s.txt,10,1,indel,strict,45,55,3,3,2,0,0,0,,equal_A10_tenengolts_n10_s608_60s,tenengolts+greedy
+data/a10_equal_budget/equal_A10_hybrid_n10_s608_60s.txt,10,1,indel,strict,45,55,3,3,2,0,0,0,,equal_A10_hybrid_n10_s608_60s,hybrid
+data/a10_equal_budget/equal_A10_greedy_n10_s608_60s.txt,10,1,indel,strict,45,55,3,3,2,0,0,0,,equal_A10_greedy_n10_s608_60s,greedy
+data/a10_equal_budget/equal_A10_random_n12_s707_60s.txt,12,1,indel,strict,45,55,3,3,2,0,0,0,,equal_A10_random_n12_s707_60s,random
+data/a10_equal_budget/equal_A10_runaware_n12_s813_60s.txt,12,1,indel,strict,45,55,3,3,2,0,0,0,,equal_A10_runaware_n12_s813_60s,runaware
+data/a10_equal_budget/equal_A10_tenengolts_n12_s610_60s.txt,12,1,indel,strict,45,55,3,3,2,0,0,0,,equal_A10_tenengolts_n12_s610_60s,tenengolts+greedy
+data/a10_equal_budget/equal_A10_hybrid_n12_s610_60s.txt,12,1,indel,strict,45,55,3,3,2,0,0,0,,equal_A10_hybrid_n12_s610_60s,hybrid
+data/a10_equal_budget/equal_A10_greedy_n12_s610_60s.txt,12,1,indel,strict,45,55,3,3,2,0,0,0,,equal_A10_greedy_n12_s610_60s,greedy

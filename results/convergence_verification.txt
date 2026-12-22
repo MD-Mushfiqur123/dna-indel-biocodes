@@ -1,0 +1,4 @@
+Independent DNA codebook verification report
+Canonical format: uppercase ACGT, sorted, unique, LF-only.
+{"codeword_count": 106137, "coverage_percent": 24.00376796722412, "covered": 1006791, "cross_hybridization": {"fraction_pairs_rc4_plus": 0.0, "k_max": 0, "pairs_evaluated": 0, "sampling": "disabled_or_fewer_than_two"}, "dp_mode": "sampled", "dp_pairs": 1000, "errors": [], "ground_universe_size": 4194304, "lcs_margin_min": 0, "max_lcs": 10, "path": "results/convergence/n12_t1_progress_codebook.txt", "runtime_sec": 2.5840134860000035, "sha256": "fe23763309971f8bb5cda87ee05e2820de1d0ac9b9ec7830ee9c16a9e556d411", "status": "PASS"}
+SUMMARY pass=1 fail=0 total=1

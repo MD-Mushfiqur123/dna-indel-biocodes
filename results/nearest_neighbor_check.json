@@ -1,0 +1,6 @@
+{
+  "tested": 352,
+  "failures": 0,
+  "status": "PASS",
+  "scope": "128-codeword subset of the verified n=8 codebook; exact nearest-neighbor check over all single deletion/insertion words for eight codewords"
+}

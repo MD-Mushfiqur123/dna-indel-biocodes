@@ -1,0 +1,116 @@
+{
+  "cross_hybridization_scopes": {
+    "all_manifest": 42,
+    "primary": 7,
+    "primary_and_ablations": 37
+  },
+  "errors": [],
+  "linked_codebooks": {
+    "proposed_n10_t1": {
+      "paths": [
+        "data/codebook_n10_t1_strict.txt"
+      ],
+      "payload_rows": 0,
+      "sha256": "b6819f7355ff15f503ab161f7ef050e9a81747dae9b3d816bd3bd7d9a988cc73",
+      "simulation_rows": 15
+    },
+    "proposed_n10_t2": {
+      "paths": [
+        "data/codebook_n10_t2_strict.txt"
+      ],
+      "payload_rows": 0,
+      "sha256": "f508f53ebc4f812261c2b62b8051ea05f5c03b0c83e6f959e22d11894111b2b5",
+      "simulation_rows": 8
+    },
+    "proposed_n10_t2_edit_decoder": {
+      "paths": [
+        "data/codebook_n10_t2_strict.txt"
+      ],
+      "payload_rows": 0,
+      "sha256": "f508f53ebc4f812261c2b62b8051ea05f5c03b0c83e6f959e22d11894111b2b5",
+      "simulation_rows": 3
+    },
+    "proposed_n10_t2_indel_decoder": {
+      "paths": [
+        "data/codebook_n10_t2_strict.txt"
+      ],
+      "payload_rows": 0,
+      "sha256": "f508f53ebc4f812261c2b62b8051ea05f5c03b0c83e6f959e22d11894111b2b5",
+      "simulation_rows": 9
+    },
+    "proposed_n12_t1_edit_decoder": {
+      "paths": [
+        "data/codebook_n12_t1_strict.txt"
+      ],
+      "payload_rows": 0,
+      "sha256": "5f8b5256cd043f35309ff2a1806d78d7303c507b2766a2d9c6ce65893ff0b7fe",
+      "simulation_rows": 4
+    },
+    "proposed_n12_t1_indel_decoder": {
+      "paths": [
+        "data/codebook_n12_t1_strict.txt"
+      ],
+      "payload_rows": 0,
+      "sha256": "5f8b5256cd043f35309ff2a1806d78d7303c507b2766a2d9c6ce65893ff0b7fe",
+      "simulation_rows": 12
+    },
+    "proposed_n12_t2_edit_decoder": {
+      "paths": [
+        "data/codebook_n12_t2_strict.txt"
+      ],
+      "payload_rows": 0,
+      "sha256": "ba6fe95622d2d8147ade5255753c4349fa2836e76aaa96eccb698a57a998dd24",
+      "simulation_rows": 3
+    },
+    "proposed_n12_t2_indel_decoder": {
+      "paths": [
+        "data/codebook_n12_t2_strict.txt"
+      ],
+      "payload_rows": 0,
+      "sha256": "ba6fe95622d2d8147ade5255753c4349fa2836e76aaa96eccb698a57a998dd24",
+      "simulation_rows": 9
+    },
+    "proposed_n8_t1": {
+      "paths": [
+        "data/ablations/A5_relaxed_gc_n8.txt",
+        "data/codebook_n8_t1_strict.txt"
+      ],
+      "payload_rows": 9,
+      "sha256": "ee398e7a56adf1cf810df7e657e90a2a96931d0e9acafe060e46d46f4d128b93",
+      "simulation_rows": 21
+    },
+    "random_bio_n8_matched": {
+      "paths": [
+        "data/controls/random_bio_n8_matched.txt"
+      ],
+      "payload_rows": 0,
+      "sha256": "183749e623b1cd89720ebf6bcd73ad943571128ec019ab6c94e7436d269f8da0",
+      "simulation_rows": 12
+    },
+    "random_unconstrained_n8_matched": {
+      "paths": [
+        "data/controls/random_unconstrained_n8_matched.txt"
+      ],
+      "payload_rows": 0,
+      "sha256": "789c58f01ff856f261b4b8c8a78994979c1d627651a941004912f8556689a150",
+      "simulation_rows": 12
+    },
+    "tenengolts_n8_t1": {
+      "paths": [
+        "data/baselines/tenengolts_n8_t1_strict.txt"
+      ],
+      "payload_rows": 0,
+      "sha256": "9d59a58285ad277a72f72ff4dc7cd671f02b11bdd2bb505760379e249e2a6f7e",
+      "simulation_rows": 12
+    }
+  },
+  "payload_rows_checked": 9,
+  "radius": {
+    "artifacts": 5,
+    "failures": 0,
+    "samples": 1000,
+    "status": "PASS"
+  },
+  "simulation_rows_checked": 120,
+  "status": "PASS"
+}

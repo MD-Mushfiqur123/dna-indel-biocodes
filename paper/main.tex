@@ -1,0 +1,157 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\input{metrics.tex}
+
+\title{Biochemically Constrained 4-ary DNA Indel-Correcting Codebooks:\\A Reproducible Pilot Study}
+\author{Md Mushfiqur Rahim\\Independent Researcher, Bangladesh}
+\date{20 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We constructed and checked fixed-length quaternary codebooks for insertion/deletion correction under integer GC-content, homopolymer-run, and reverse-complement stem constraints. The standard pilot covers lengths $n\in\{8,9,10,11,12\}$ and deletion radii $t\in\{1,2\}$. It reports verified construction sizes, certified upper bounds, and synthetic-channel results. Deep searches and edit-metric ablations are reported separately, with the A10 and deep measurements tabulated in Pilot results. Independent checks use an exact deletion-ball ownership/disjointness check for indel artifacts and the declared radius-one edit ball for edit artifacts. Dynamic-programming checks are labeled exhaustive or sampled. A deterministic payload/CRC round-trip is included. The hairpin predicate is a structural proxy, not a thermodynamic folding calculation.
+\end{abstract}
+
+\noindent\textbf{Keywords.} DNA storage; insertion/deletion correction; quaternary codebooks; deletion-correcting codes; synthetic channels.
+
+\noindent\textbf{Availability.} The project repository is \url{https://github.com/MD-Mushfiqur123/dna-indel-biocodes}. Source code is MIT-licensed and generated data are CC-BY-4.0 licensed. The full local release archive, lightweight GitHub layout, and DOI status are documented in the Code and data availability section. The reserved Figshare DOI for the dataset is \texttt{10.6084/m9.figshare.35454283}.
+
+\section{Introduction}
+DNA storage needs codebooks that control synchronization errors and sequence-level constraints. This paper separates pure indel correction from full edit correction, which also permits substitutions. Levenshtein~\cite{levenshtein1966} provides the deletion/insertion framework. Varshamov--Tenengolts and Tenengolts give binary and nonbinary constructive results~\cite{varshamovtenengolts1965,tenengolts1984}. DNA-storage formulations and single-indel/single-edit encoders add context~\cite{cai2019optimal}. Work on non-binary VT, synthesis-constrained, burst-deletion, and alphabet-dependent insdel codes supplies further background~\cite{nguyen2022nonbinaryvt,christnata2023synthesis,song2024burst,kong2024insdel}. A 2024 survey reviews DNA-storage coding~\cite{sabary2024survey}.
+
+This is a bounded pilot rather than a comprehensive comparison. It reports \AblationMeasuredCount{} measured ablation configurations and keeps deep-campaign artifacts in separate scopes. Empirical sequencing traces and thermodynamic folding are outside its scope. The cited literature provides conceptual or asymptotic context.
+
+\section{Definitions and constraints}
+Let $\Sigma_4=\{A,C,G,T\}$, and encode $A,C,G,T$ as $0,1,2,3$, respectively. Symbol zero occupies the least significant two bits of an unsigned integer. For a strand $x$ of length $n$, $D_t(x)$ is the set of distinct length-$(n-t)$ subsequences obtained by exactly $t$ deletions. For equal-length strands,
+\[
+ d_{\mathrm{indel}}(x,y)=2(n-\operatorname{LCS}(x,y)).
+\]
+The implementation uses disjoint $D_t(x)$ sets for pure indel correction and a separate radius-one full-edit ball for the edit-metric ablation. Full Levenshtein distance is not interchangeable with indel distance.
+
+GC filtering uses integer inequalities $100\,\mathrm{gc}(x)\geq \gamma_{\min}n$ and $100\,\mathrm{gc}(x)\leq \gamma_{\max}n$. For strict $[45\%,55\%]$ balance and $n=9$, no integer GC count is feasible: $4/9=44.44\%$ and $5/9=55.56\%$. The separate \texttt{bal45} benchmark uses GC counts $\{4,5\}$ and is labeled accordingly.
+
+The primary profile caps homopolymer runs at three symbols. Its hairpin predicate excludes a complementary stem of length three separated by a loop of at least two symbols. The predicate is a combinatorial structural proxy. It does not compute nearest-neighbor stacking energies, dangling ends, G--T wobble pairs, or a minimum free energy $\Delta G^\circ_{37}$.
+
+\section{Algorithms and certified bounds}
+The C11 engine enumerates the feasible universe and keeps deletion-count and XOR-owner arrays over the target deletion universe. This avoids an $O(|V|^2)$ adjacency matrix. Greedy, random, run-aware, Tenengolts-seeded, and iterated ruin-and-recreate strategies are available. The engine checks candidate disjointness before promotion, and the independent verifier uses the declared metric.
+
+The \texttt{uniform\_constant\_exact} certificate is a trivial uniform volume/dual bound, not an optimized multiplicative-weights dual packing vector. If $m$ is the minimum deletion-ball size over the feasible universe and $Y_V$ is the union of all deletion balls, constant weights $w(y)=1/m$ give
+\[
+ |C|\leq \left\lfloor \frac{|Y_V|}{m}\right\rfloor.
+\]
+A second certificate partitions source strands and target deletion words by GC count. Each per-stratum bound uses an exact rational weight and the corresponding reachable target window; the sum is reported separately. These bounds are valid; they do not claim that a heuristic LP solver found an optimal dual solution.
+
+The campaign tested sparse multiplicative-weight dual-packing heuristics. Floating-point weights are not evidence by themselves. The C generator rounds a candidate to integer weights at a declared scale, checks every source load, and writes a sealed payload. An independent Python verifier re-enumerates every feasible source and deletion ball, checks every integer load and union count, and validates both payload and certificate SHA-256 values. Only rows with a full independent PASS are used as certified MWU bounds.
+
+The original seven-row table is preserved in \texttt{results/dual\_bounds.csv}. Expanded verified rows are in \texttt{results/upper\_bounds\_dual\_mw.csv}; timeout and unsealed records are in \texttt{results/dual\_mwu\_attempts.csv}. Heuristic and certification timeouts are logged separately. An exact uniform fallback is labeled as such, not as an MWU improvement. The $n=12$, $t=3$ fallback is not an MWU certificate. The primary table uses the strongest verified bound available for each standard tuple. Deep artifacts and their statistics stay out of the five-seed primary summary.
+
+\section{Pilot results}
+Table~\ref{tab:pilot} lists independently verified constructed sizes, certified upper bounds, gaps, and information density. The $n=9$ row uses the explicitly labeled \texttt{bal45} benchmark. All values are generated by \texttt{paper/metrics.tex} from the result CSV files.
+
+\begin{table}[htbp]
+\centering
+\caption{Verified pilot codebook sizes, certified upper bounds, gaps, and information density.}
+\label{tab:pilot}
+\begin{tabular}{ccccccc}
+\toprule
+$n$ & $t$ & profile & $|C|$ & certified $U$ & $U-|C|$ & $R_2$ (bits/nt)\\
+\midrule
+8 & 1 & strict & \SizeNEightTOneStrict & \DualNEightTOneStrict & \GapNEightTOneStrict & \RateNEightTOneStrict\\
+9 & 1 & bal45 & \SizeNNineTOneBalFourFive & \DualNNineTOneBalFourFive & \GapNNineTOneBalFourFive & \RateNNineTOneBalFourFive\\
+10 & 1 & strict & \SizeNTenTOneStrict & \DualNTenTOneStrict & \GapNTenTOneStrict & \RateNTenTOneStrict\\
+11 & 1 & strict & \SizeNElevenTOneStrict & \DualNElevenTOneStrict & \GapNElevenTOneStrict & \RateNElevenTOneStrict\\
+12 & 1 & strict & \SizeNTwelveTOneStrict & \DualNTwelveTOneStrict & \GapNTwelveTOneStrict & \RateNTwelveTOneStrict\\
+10 & 2 & strict & \SizeNTenTTwoStrict & \DualNTenTTwoStrict & \GapNTenTTwoStrict & \RateNTenTTwoStrict\\
+12 & 2 & strict & \SizeNTwelveTTwoStrict & \DualNTwelveTTwoStrict & \GapNTwelveTTwoStrict & \RateNTwelveTTwoStrict\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The standard manifest contains \ManifestCodebookCount{} independently verified codebook artifacts, including the bounded ablation companion. The 23 deep artifacts and ten supported equal-cap A10 searches remain in separate scopes. Filtered Tenengolts classes are constructed and verified independently in \texttt{data/baselines/}; their sizes and gains are recorded in \texttt{results/best_summary.csv}. No tuple in this pilot has the \texttt{PROVEN\_EXACT\_OPTIMUM} label.
+
+The deep and A10 scopes are separate from the standard five-seed aggregate. The verified \texttt{soak_n8_t1_strict_hybrid_s801_1800s} run contains 1,017 codewords for $n=8$, $t=1$. The ten-row \texttt{results/a10_equal_budget.csv} scope records tenengolts+greedy searches with 10,298 codewords at $n=10$, $t=1$ in 0.114547 s and 108,854 codewords at $n=12$, $t=1$ in 1.760352 s. Their sources are \texttt{results/deep_search_summary.csv} and \texttt{results/a10_equal_budget.csv}. They are not standard five-seed aggregates or simulation-codebook hash substitutions.
+
+\section{Figures}
+Figures~\ref{fig:filtering-funnel}, \ref{fig:ablation-rates}, \ref{fig:convergence-ils}, \ref{fig:channel-fer}, and \ref{fig:progress-convergence} summarize the filtering, ablation, convergence, channel, and progress results.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig1_filtering_funnel.svg}
+\caption{Exact filtering funnel and certified packing bounds on a logarithmic scale.}
+\label{fig:filtering-funnel}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig2_ablation_rates.svg}
+\caption{Constraint-ablation information density for the bounded pilot.}
+\label{fig:ablation-rates}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig3_convergence_ils.svg}
+\caption{Convergence diagnostic for iterated local search.}
+\label{fig:convergence-ils}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig4_channel_fer.svg}
+\caption{Synthetic-channel frame error rate results.}
+\label{fig:channel-fer}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig5_progress_convergence.svg}
+\caption{Bounded search progress using verified incumbent sizes.}
+\label{fig:progress-convergence}
+\end{figure}
+
+The five figure sources are supplied as SVG fallbacks in \texttt{paper/figures/}. No local PDF conversion was available; convert these files to PDF before a pdflatex-only Overleaf build, or use an SVG-capable workflow.
+
+\section{Verification and reproducibility}
+The independent Python verifier reads canonical codebook bytes and rejects BOMs, CRLF, blank lines, duplicates, invalid bases, and non-lexicographic artifacts. It checks the biochemical predicates with integer arithmetic. Every indel artifact receives an exact deletion-ball ownership/disjointness check. LCS dynamic programming is exhaustive only where the per-file record declares \texttt{dp\_mode=exhaustive}; \texttt{sampled} records use the declared bounded sample of up to 50,000 pairs and are not exhaustive proofs.
+
+The A9 n=8 edit artifact uses \texttt{exact\_radius\_one\_edit\_ball+exhaustive\_DP}. A9 n=10 and the separate A9 n=12 deep artifact use \texttt{exact\_radius\_one\_edit\_ball+sampled\_DP}, with 50,000 sampled pairs and minimum sampled edit distance 3. Adversarial fixtures test corrupted hashes, malformed bytes, constraint violations, collisions, and the distinction between indel and edit correction. The standard 42-row manifest and ablation artifacts declare \texttt{no\_pal6=0}. Separate deep A11 artifacts at n=8, 10, and 12 were run with \texttt{no\_pal6=1} and independently passed. No no-palindrome-6 claim is made for the standard manifest.
+
+Reproduce the checks with \texttt{make test}, \texttt{make verify}, and \texttt{make audit}. Per-file SHA-256 values and PASS/FAIL records are in \texttt{results/verification_report.txt}. The separate bounded diagnostic, \texttt{make convergence}, records incumbent-size progress and a declared sampled-DP verification report. It is not a manifest codebook or an optimality proof. The consistency auditor checks certificate floors, summary rates, simulation intervals, SVG XML, and LaTeX metric synchronization.
+
+\section{Synthetic storage-channel pilot}
+A deterministic payload of at least 1,024 bytes is framed with a CRC-16/CCITT header and encoded into a power-of-two prefix of the $n=8$ codebook. The noiseless round-trip status is \texttt{\PayloadRoundTrip}. The simulator tests symmetric indel, mixed synthesis/sequencing proxy, and homopolymer-biased parametric channels. It reports corrected, erasure, and silent-misdecode fractions, FER with Wilson 95\% intervals, and an explicitly defined erasure-worst-case BER. Every Monte Carlo row uses seed $20261220$, recorded in the CSV.
+
+The \SimulationRowCount{}-row pilot uses \PilotIndelTrials{} trials for t=1 indel/edit rows and \PilotT2Trials{} trials for the eight t=2 indel rows. The extended grid has 30 indel-decoder points with \FullIndelTrials{} trials, 10 full-edit radius-one diagnostics with \FullEditTrials{} trials, and \PayloadRowCount{} synthetic payload points with \PayloadTrials{} trials per frame. The extended edit diagnostics do not claim t=2 full-edit correction. Exact per-row counts are in the CSV files rather than inferred from a plot. The extended-channel results are recorded in \texttt{results/simulation_full_report.md}.
+
+These channels are synthetic parametric models, not empirical Nanopore or Illumina measurements. No wet-lab validation is claimed. Decoding outside the declared radius is declared as erasure when no unique codeword is found; no maximum-likelihood claim is made for arbitrary noise. The payload experiment has no outer erasure-correcting code, so a strand erasure can make the whole frame an erasure.
+
+\section{Limitations}
+The standard primary results use five logged seeds with a bounded ablation companion. Deep-campaign artifacts and high-trial simulations retain their own scopes. The soak queue stopped with 12 deferrals, recorded in \texttt{results/final\_dance\_state.json}. Empirical biological channels and thermodynamic folding are not claimed.
+
+Hairpin and cross-hybridization measurements are combinatorial proxies. For the seven primary records, the sampled \texttt{cross\_hybridization} fraction with reverse-complement overlap \texttt{rc>=4} is \CrossHybridPrimaryFractionMin{}--\CrossHybridPrimaryFractionMax{}, and \texttt{k\_max} spans \CrossHybridPrimaryKMin{}--\CrossHybridPrimaryKMax{}. The 37 primary-plus-ablation records have fraction range \CrossHybridPrimaryAblationFractionMin{}--\CrossHybridPrimaryAblationFractionMax{} and \texttt{k\_max} range \CrossHybridPrimaryAblationKMin{}--\CrossHybridPrimaryAblationKMax{}. Across all 42 manifest records, the fraction range is \CrossHybridAllFractionMin{}--\CrossHybridAllFractionMax{}, with \texttt{k\_max} range \CrossHybridAllKMin{}--\CrossHybridAllKMax{}. These sampled structural diagnostics are not wet-lab evidence.
+
+Single-strand self-hairpin filtering does not prevent inter-strand hybridization. Direct concatenation without spacers can create cross-boundary homopolymers unless a boundary-safe profile is used. Heuristic lower bounds and loose packing upper bounds do not establish exact capacity or optimality; equality is required for an exact-optimality claim. No matched finite-length numerical literature comparison is claimed.
+
+\section{Conclusion}
+The standard 42-row manifest, five-seed aggregate, 23-artifact deep scope, and ten-row A10 equal-budget scope remain distinct. The A10 and deep measurements are reported in the Pilot results section. The $n=12$, $t=3$ dual attempt remains \texttt{TIMEOUT\_UNSEALED\_FALLBACK}.
+
+\section{Code and data availability}
+The repository is \url{https://github.com/MD-Mushfiqur123/dna-indel-biocodes}. The full local Zenodo-candidate snapshot is \texttt{dna-indel-biocodes-final-dance-verified.tar.gz} (49,626,254 bytes; SHA-256 \texttt{780a727b1477bf8adef060b75d7c3ca81f0e096dc24961217a9807763326908b}). It preserves the large \texttt{.u64} dual certificates and raw evidence. The lightweight GitHub package omits \texttt{data/dual\_certs/*.u64} files and transient scratch material while retaining \texttt{results/upper_bounds_dual_mw.csv} and \texttt{results/dual_bounds.csv}. No GitHub or Zenodo upload has been performed. The reserved Figshare DOI for the dataset is \texttt{10.6084/m9.figshare.35454283}.
+
+The repository contains the C engine, independent verifier, raw codeword files, checksums, experiment logs, simulation tables, vector figures, and this manuscript source. Computational tooling assisted implementation and draft preparation. Deterministic scripts audit the generated artifacts. Human author review is required before submission or external archiving. The package scripts perform no external GitHub, Zenodo, or journal upload.
+
+\noindent\textbf{CRediT authorship contribution statement.} Md Mushfiqur Rahim: Conceptualization, Methodology, Software, Validation, Formal analysis, Investigation, Data curation, Writing -- Original draft, Writing -- Review \& Editing, Visualization.
+
+\noindent\textbf{Funding.} This research received no external funding.
+
+\noindent\textbf{Acknowledgments.} The author has no additional acknowledgments.
+
+\noindent\textbf{Competing interests.} The author declares no competing interests.
+
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

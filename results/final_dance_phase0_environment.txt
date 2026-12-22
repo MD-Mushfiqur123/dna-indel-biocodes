@@ -1,0 +1,8 @@
+PHASE0_ENVIRONMENT
+2026-12-21T09:02:11Z
+MemTotal:        2030376 kB
+MemAvailable:    1441396 kB
+SwapTotal:             0 kB
+SwapFree:              0 kB
+JuiceFS:ws-01a294916907728ab03d0dcd1501f3df 21474836480 67252224 21407584256   1% /home/user
+model name	: Intel(R) Xeon(R) Processor @ 2.60GHz

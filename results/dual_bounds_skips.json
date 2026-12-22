@@ -1,0 +1,15 @@
+{
+  "items": [
+    {
+      "certificate_method": "uniform_exact_integer_fallback",
+      "certification_timed_out": "1",
+      "heuristic_timed_out": "1",
+      "independent_verification": "NOT_RUN_UNSEALED",
+      "name": "n12_t3_strict",
+      "reason": "TIMEOUT_UNSEALED_FALLBACK",
+      "sealed_certificate": false,
+      "timed_out": "1"
+    }
+  ],
+  "status": "RECORDED"
+}

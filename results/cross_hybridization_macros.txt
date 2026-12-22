@@ -1,0 +1,12 @@
+277:\newcommand{\CrossHybridPrimaryFractionMin}{0.09034}
+278:\newcommand{\CrossHybridPrimaryFractionMax}{0.24352}
+279:\newcommand{\CrossHybridPrimaryKMin}{8}
+280:\newcommand{\CrossHybridPrimaryKMax}{10}
+281:\newcommand{\CrossHybridPrimaryAblationFractionMin}{0.07784}
+282:\newcommand{\CrossHybridPrimaryAblationFractionMax}{0.25722}
+283:\newcommand{\CrossHybridPrimaryAblationKMin}{8}
+284:\newcommand{\CrossHybridPrimaryAblationKMax}{11}
+285:\newcommand{\CrossHybridAllFractionMin}{0.07784}
+286:\newcommand{\CrossHybridAllFractionMax}{0.25722}
+287:\newcommand{\CrossHybridAllKMin}{7}
+288:\newcommand{\CrossHybridAllKMax}{11}

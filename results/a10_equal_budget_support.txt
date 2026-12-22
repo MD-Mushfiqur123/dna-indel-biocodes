@@ -1,0 +1,11 @@
+A10 equal-budget supported-search scope
+ bin/dna_indel_search --algo greedy|random|runaware|tenengolts|ils|hybrid
+ dual_hybrid=NOT_SUPPORTED; its two draft placeholder rows were removed from the canonical CSV.
+ tenengolts+greedy=SUPPORTED (algo=tenengolts performs Tenengolts seeding followed by greedy_pass).
+ equal_budget_rule=budget_sec is the CLI cap; actual_runtime_sec is measured engine runtime.
+ early_completion=NOT equal wall-clock; no duration is fabricated.
+ canonical_rows=10 (five n=10 and five n=12 supported searches); every row has a real runtime, PASS verification, and exact deletion-ball ownership/disjointness check: PASS.
+ release_evidence=data/a10_equal_budget/ with a separate manifest and checksum file; candidate_path values are release-safe byte-identical copies.
+ algebraic Tenengolts reference sizes retained only as provenance: n=10=6113, n=12=62880; they have no search runtime and are not equal-budget search rows.
+ unsupported dual_hybrid rows are recorded only in results/a10_equal_budget_provenance.json, not in the canonical measured table.
+ original mixed draft and pre-curation CSV are read-only excluded backups; raw candidate copies and the original-to-release hash index are in results/release_evidence/.

@@ -1,0 +1,15 @@
+PYTHON_SYNTAX_PASS scripts/rerun_primary_n8_20s.py
+PYTHON_SYNTAX_PASS scripts/generate_cross_hybridization.py
+PYTHON_SYNTAX_PASS scripts/verify_release_archive.py
+PYTHON_SYNTAX_PASS scripts/ablation_driver.py
+PYTHON_SYNTAX_PASS src/audit_consistency.py
+PYTHON_SYNTAX_PASS src/generate_metrics_tex.py
+PYTHON_SYNTAX_PASS src/generate_figures.py
+PYTHON_SYNTAX_PASS src/simulate_full.py
+PYTHON_SYNTAX_PASS src/lint_latex.py
+REQUIRED_VERIFICATION_TEXT_PASS paper/main.tex
+REQUIRED_VERIFICATION_TEXT_PASS results/final_polish_audit.md
+ABLATION_METADATA_POSITIVE_CHECK=PASS rows=30
+BIBLIOGRAPHY_ENTRY_COUNT=9
+REQUIRED_TEXT_AUDIT=PASS
+REQUIRED_TEXT_AUDIT_EXIT=0

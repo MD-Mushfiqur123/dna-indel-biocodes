@@ -1,0 +1,7 @@
+primary records=7 fraction_min=0.09034 fraction_max=0.24352 k_min=8 k_max=10
+primary min_record=data/codebook_n8_t1_strict.txt max_record=data/codebook_n12_t2_strict.txt
+primary_and_ablations records=37 fraction_min=0.07784 fraction_max=0.25722 k_min=8 k_max=11
+primary_and_ablations min_record=data/ablations/A0_unconstrained_n8.txt max_record=data/ablations/A6_run2_n12.txt
+all_manifest records=42 fraction_min=0.07784 fraction_max=0.25722 k_min=7 k_max=11
+all_manifest min_record=data/ablations/A0_unconstrained_n8.txt max_record=data/ablations/A6_run2_n12.txt
+Scope: manifest records with pairs_evaluated>0; fraction_pairs_rc4_plus and k_max are sampled structural diagnostics, not thermodynamic validation.

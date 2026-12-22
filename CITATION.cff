@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "Biochemically Constrained 4-ary DNA Indel-Correcting Codebooks"
+doi: 10.6084/m9.figshare.35454283
+authors:
+  - name: Md Mushfiqur Rahim
+    affiliation: Independent Researcher, Bangladesh
+    website: https://github.com/MD-Mushfiqur123/dna-indel-biocodes
+message: "If you use this software or its generated data, please cite this repository."
+license: MIT
+data-license: CC-BY-4.0
+repository-code: https://github.com/MD-Mushfiqur123/dna-indel-biocodes
+keywords:
+  - DNA data storage
+  - insertion deletion codes
+  - combinatorial coding theory
+  - constrained coding
+  - reproducible research

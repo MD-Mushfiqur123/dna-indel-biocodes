@@ -1,0 +1,15 @@
+{
+  "mode": "standard",
+  "completed": 7,
+  "total_primary": 7,
+  "seeds": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "deferred": [],
+  "status": "STANDARD_COMPLETE",
+  "generated_utc": "2026-12-20T18:30:06.081710+00:00"
+}

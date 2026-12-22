@@ -1,0 +1,243 @@
+{
+  "biblio_scope": {
+    "entry_count": 9,
+    "entry_ids": [
+      "levenshtein1966",
+      "varshamovtenengolts1965",
+      "tenengolts1984",
+      "cai2019optimal",
+      "nguyen2022nonbinaryvt",
+      "christnata2023synthesis",
+      "song2024burst",
+      "kong2024insdel",
+      "sabary2024survey"
+    ],
+    "human_review": "REQUIRED_BEFORE_EXTERNAL_SUBMISSION",
+    "note": "All nine bibliography entries have automated primary-source URL/bibliographic checks; no secondary numerical table was imported. Human author review remains required before external submission.",
+    "primary_source_url_check_status": "PASS_AUTOMATED",
+    "requested_for_human_verification": true,
+    "selection": "all_bibliography"
+  },
+  "bibtex_audit_notes": [
+    {
+      "automated_source_check": "PRIMARY_SOURCE_URL_FETCHED",
+      "bibtex_note_after_cleanup": "arXiv record; asymptotic redundancy context only",
+      "human_review": "NOT_PERFORMED",
+      "id": "nguyen2022nonbinaryvt",
+      "original_note": "arXiv record verified 2026-12-20; asymptotic redundancy context only"
+    },
+    {
+      "automated_source_check": "PRIMARY_SOURCE_URL_FETCHED",
+      "bibtex_note_after_cleanup": "arXiv record; synthesis-constrained context only",
+      "human_review": "NOT_PERFORMED",
+      "id": "christnata2023synthesis",
+      "original_note": "arXiv record verified 2026-12-20; synthesis-constrained context only"
+    },
+    {
+      "automated_source_check": "PRIMARY_SOURCE_URL_FETCHED",
+      "bibtex_note_after_cleanup": "Version 3 record; burst-deletion context only",
+      "human_review": "NOT_PERFORMED",
+      "id": "song2024burst",
+      "original_note": "Version 3 record verified 2026-12-20; burst-deletion context only"
+    },
+    {
+      "automated_source_check": "PRIMARY_SOURCE_URL_FETCHED",
+      "bibtex_note_after_cleanup": "Version 1 record; asymptotic bounds context only",
+      "human_review": "NOT_PERFORMED",
+      "id": "kong2024insdel",
+      "original_note": "Version 1 record verified 2026-12-20; asymptotic bounds context only"
+    },
+    {
+      "automated_source_check": "PRIMARY_SOURCE_URL_FETCHED",
+      "bibtex_note_after_cleanup": "Primary PDF; review context only",
+      "human_review": "NOT_PERFORMED",
+      "id": "sabary2024survey",
+      "original_note": "Primary PDF verified 2026-12-20; review context only"
+    }
+  ],
+  "bibtex_cleanup": {
+    "automated_source_check": "PRIMARY_SOURCE_URL_FETCHED",
+    "doi_url_lines_unchanged": true,
+    "entry_count": 9,
+    "internal_audit_notes_removed": 5
+  },
+  "checked_date": "2026-12-20",
+  "citation_key_check": {
+    "bibliography_entries": 9,
+    "broken_citations": 0,
+    "broken_includes": 0,
+    "broken_references": 0,
+    "missing_macros": 0,
+    "status": "PASS"
+  },
+  "human_author_review": "REQUIRED_BEFORE_EXTERNAL_SUBMISSION",
+  "method": "Automated primary-source URL and bibliographic metadata checks; no secondary numerical table imported",
+  "numerical_comparison_note": "No matched finite-length numerical comparison for the exact project GC/run/hairpin profiles is claimed; cited works provide conceptual or asymptotic context only.",
+  "numerical_comparison_status": "NOT_CLAIMED_NO_MATCHED_FINITE_LENGTH_BASELINE",
+  "primary_source_url_checks": [
+    {
+      "check_type": "AUTOMATED_URL_AND_METADATA_FETCH",
+      "checked_fields": [
+        "title",
+        "author",
+        "journal",
+        "volume",
+        "pages",
+        "bibcode"
+      ],
+      "id": "levenshtein1966",
+      "resolved_url": "https://scixplorer.org/abs/1966SPhD...10..707L/abstract",
+      "status": "PASS",
+      "url": "https://ui.adsabs.harvard.edu/abs/1966SPhD...10..707L"
+    },
+    {
+      "check_type": "AUTOMATED_URL_AND_METADATA_FETCH",
+      "checked_fields": [
+        "title",
+        "authors",
+        "journal",
+        "volume",
+        "issue",
+        "pages",
+        "year"
+      ],
+      "id": "varshamovtenengolts1965",
+      "status": "PASS",
+      "url": "https://errorcorrectionzoo.org/c/vt_single_deletion"
+    },
+    {
+      "check_type": "AUTOMATED_URL_AND_METADATA_FETCH",
+      "checked_fields": [
+        "title",
+        "author",
+        "journal",
+        "volume",
+        "issue",
+        "pages",
+        "year",
+        "doi"
+      ],
+      "id": "tenengolts1984",
+      "status": "PASS",
+      "url": "https://ieeexplore.ieee.org/abstract/document/1056962/"
+    },
+    {
+      "check_type": "AUTOMATED_URL_AND_METADATA_FETCH",
+      "checked_fields": [
+        "title",
+        "authors",
+        "eprint",
+        "year"
+      ],
+      "id": "cai2019optimal",
+      "status": "PASS",
+      "url": "https://arxiv.org/abs/1910.06501"
+    },
+    {
+      "check_type": "AUTOMATED_URL_AND_METADATA_FETCH",
+      "checked_fields": [
+        "title",
+        "authors",
+        "eprint",
+        "year",
+        "doi"
+      ],
+      "id": "nguyen2022nonbinaryvt",
+      "status": "PASS",
+      "url": "https://arxiv.org/abs/2212.10721"
+    },
+    {
+      "check_type": "AUTOMATED_URL_AND_METADATA_FETCH",
+      "checked_fields": [
+        "title",
+        "authors",
+        "eprint",
+        "year",
+        "doi"
+      ],
+      "id": "christnata2023synthesis",
+      "status": "PASS",
+      "url": "https://arxiv.org/abs/2305.07274"
+    },
+    {
+      "check_type": "AUTOMATED_URL_AND_METADATA_FETCH",
+      "checked_fields": [
+        "title",
+        "authors",
+        "eprint",
+        "year",
+        "doi",
+        "version_v3"
+      ],
+      "id": "song2024burst",
+      "status": "PASS",
+      "url": "https://arxiv.org/abs/2401.05859"
+    },
+    {
+      "check_type": "AUTOMATED_URL_AND_METADATA_FETCH",
+      "checked_fields": [
+        "title",
+        "authors",
+        "eprint",
+        "year",
+        "doi",
+        "version_v1"
+      ],
+      "id": "kong2024insdel",
+      "status": "PASS",
+      "url": "https://arxiv.org/abs/2408.10961"
+    },
+    {
+      "check_type": "AUTOMATED_URL_AND_METADATA_FETCH",
+      "checked_fields": [
+        "title",
+        "authors",
+        "journal",
+        "year",
+        "doi"
+      ],
+      "id": "sabary2024survey",
+      "status": "PASS",
+      "url": "https://cmrr-star.ucsd.edu/static/pubs/Survey_for_a_Decade_of_Coding_for_DNA_Storage.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "arxiv_doi": "10.48550/arXiv.2212.10721",
+      "id": "nguyen2022nonbinaryvt",
+      "title": "Every Bit Counts: A New Version of Non-binary VT Codes with More Efficient Encoder",
+      "url": "https://arxiv.org/abs/2212.10721",
+      "use": "Non-binary VT encoder and asymptotic redundancy context only"
+    },
+    {
+      "arxiv_doi": "10.48550/arXiv.2305.07274",
+      "id": "christnata2023synthesis",
+      "title": "Deletion Correcting Codes for Efficient DNA Synthesis",
+      "url": "https://arxiv.org/abs/2305.07274",
+      "use": "Synthesis-constrained deletion/insertion context only"
+    },
+    {
+      "arxiv_doi": "10.48550/arXiv.2401.05859",
+      "id": "song2024burst",
+      "title": "New Construction of q-ary Codes Correcting a Burst of at most t Deletions",
+      "url": "https://arxiv.org/abs/2401.05859",
+      "use": "Burst-deletion construction context only",
+      "version": "v3"
+    },
+    {
+      "arxiv_doi": "10.48550/arXiv.2408.10961",
+      "id": "kong2024insdel",
+      "title": "Combinatorial alphabet-dependent bounds for insdel codes",
+      "url": "https://arxiv.org/abs/2408.10961",
+      "use": "Alphabet-dependent insdel bound context only",
+      "version": "v1"
+    },
+    {
+      "doi": "10.1109/TMBMC.2024.3403488",
+      "id": "sabary2024survey",
+      "title": "Survey for a Decade of Coding for DNA Storage",
+      "url": "https://cmrr-star.ucsd.edu/static/pubs/Survey_for_a_Decade_of_Coding_for_DNA_Storage.pdf",
+      "use": "DNA-storage review context only; no numerical values imported"
+    }
+  ]
+}
